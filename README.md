@@ -17,6 +17,14 @@ Tenho interesse em computação, inteligência artificial, robótica, eletrônic
 
 ### [Entrelinhas](https://entrelinhas.vire.dev.br)
 
+<p align="center">
+  <a href="https://entrelinhas.vire.dev.br">
+    <img src="./assets/entrelinhas.webp"
+         alt="Página inicial do Entrelinhas"
+         width="800">
+  </a>
+</p>
+
 Biblioteca digital gratuita que desenvolvi como projeto escolar para incentivar a leitura e facilitar o acesso aos clássicos da literatura brasileira.
 
 O Entrelinhas permite ler obras diretamente pelo navegador, sem cadastro, com recursos que auxiliam tanto na leitura quanto nos estudos.
@@ -38,8 +46,8 @@ Desenvolvido com HTML, CSS e JavaScript, com atenção à acessibilidade, à exp
 | :--- | :--- | :--- |
 | 2026 | Olimpíada Nacional de Inteligência Artificial (ONIA) | **Medalha de bronze** |
 | 2026 | Campeonato de Robótica e Programação Educacional (CROPE) | **Troféu de 1º lugar** na categoria Seguidor de Linha, com o robô *Carreirinha* |
-| 2026 | Olimpíada Brasileira de Inovação, Ciência e Tecnologia (OBICT) | Classificação para a 4ª fase |
-| 2026 | Olimpíada Nacional de Astronomia Digital (ONAD) | Classificação para a 4ª fase |
+| 2026 | Olimpíada Brasileira de Inovação, Ciência e Tecnologia (OBICT) | Classificação para a 4ª fase presencial — aguardando resultado final |
+| 2026 | Olimpíada Nacional de Astronomia Digital (ONAD) | Classificação para a 4ª fase presencial — aguardando resultado final |
 | 2026 | Agrinho Programação — Front-end | Projeto entre os três destaques regionais do NRE de Umuarama |
 | 2026 | Olimpíada Brasileira de Sustentabilidade | Classificação para a 2ª fase |
 | 2025 | Olimpíada Brasileira de Inovação, Ciência e Tecnologia (OBICT) | Classificação para a 3ª fase presencial |
