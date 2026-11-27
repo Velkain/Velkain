@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="244" viewBox="0 0 800 244" role="img" aria-labelledby="title desc">
+  <title id="title">Victor Daniel dos Santos Lima (@Velkain)</title>
+  <desc id="desc">Estudante e Jovem Aprendiz na Gazin Tech, Paraná, Brasil. Áreas que gosta de explorar: programação, computação, inteligência artificial, robótica, eletrônica e ciência. Português e inglês.</desc>
+  <rect x="1" y="1" width="798" height="242" rx="14" fill="#f6f8f7" stroke="#d2ded7"/>
+  <rect x="28" y="29" width="4" height="195" rx="2" fill="#17634e"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="49" y="40" fill="#17634e" font-size="13" font-weight="600" letter-spacing="1.7">@VELKAIN</text>
+    <text x="750" y="40" fill="#4c6056" text-anchor="end" font-size="12" letter-spacing="1">PARANÁ · BRASIL</text>
+    <text x="48" y="81" fill="#1c2923" font-size="34" font-weight="600" letter-spacing="-0.6">Victor Daniel dos Santos Lima</text>
+    <text x="49" y="107" fill="#4c6056" font-size="16">Estudante · Autodidata · Jovem Aprendiz na Gazin Tech</text>
+    <path d="M49 124H750" stroke="#dce6df"/>
+    <text x="49" y="140" fill="#17634e" font-size="10.5" font-weight="600" letter-spacing="1.2">ÁREAS QUE GOSTO DE EXPLORAR</text>
+    <text x="750" y="140" fill="#4c6056" font-size="11.5" text-anchor="end">Português / English</text>
+    <g transform="translate(49 152)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Programação</text>
+    </g>
+    <g transform="translate(287 152)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Computação</text>
+    </g>
+    <g transform="translate(525 152)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 12h3m4-1 3.5-4.5M14 13l3.5 4.5"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Inteligência Artificial</text>
+    </g>
+    <g transform="translate(49 192)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M2 11v5m20-5v5M9 16h6"/><circle cx="8.5" cy="12" r=".7"/><circle cx="15.5" cy="12" r=".7"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Robótica</text>
+    </g>
+    <g transform="translate(287 192)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 3v5l4 4v9M21 8h-5l-4 4M3 16h4"/><circle cx="8" cy="8" r="1.5"/><circle cx="16" cy="8" r="1.5"/><circle cx="7" cy="16" r="1.5"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Eletrônica</text>
+    </g>
+    <g transform="translate(525 192)">
+      <rect width="225" height="32" rx="7" fill="#eaf1ed" stroke="#d3e1d8"/>
+      <g transform="translate(10 8) scale(.66)" fill="none" stroke="#17634e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v7L4.8 18.1A1.8 1.8 0 0 0 6.3 21h11.4a1.8 1.8 0 0 0 1.5-2.9L14 10V3M8 15h8"/></g>
+      <text x="34" y="21" fill="#263f34" font-size="13.5" font-weight="500">Ciência</text>
+    </g>
+  </g>
+</svg>
