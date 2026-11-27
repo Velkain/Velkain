@@ -10,7 +10,7 @@ Sou estudante do Paraná e atualmente trabalho como Jovem Aprendiz na Gazin Tech
 
 Grande parte do meu conhecimento em tecnologia vem de estudos por conta própria e de projetos pessoais. Gosto de entender como as coisas funcionam, explorar assuntos que ainda não conheço e colocar em prática o que aprendo.
 
-Tenho interesse em computação, inteligência artificial, robótica, eletrônica e ciência de modo geral. Pretendo cursar Ciência da Computação e conhecer melhor o meio acadêmico e a pesquisa científica.
+Tenho interesse em computação, inteligência artificial, robótica, eletrônica e ciência de modo geral. Pretendo continuar meus estudos no ensino superior, explorar diferentes áreas da tecnologia e conhecer melhor o meio acadêmico e a pesquisa científica.
 
 ## Projeto em destaque
 
@@ -52,9 +52,11 @@ Desenvolvido com HTML, CSS e JavaScript, com atenção à acessibilidade, à exp
 ## Experiências
 
 - Jovem Aprendiz na Gazin Tech.
-- Experiência anterior na área da saúde, onde desenvolvi uma ferramenta utilizando Python e OCR para automatizar o preenchimento de dados a partir de solicitações de exames.
+- Desenvolvimento de uma ferramenta em Python com OCR para automatizar o registro de solicitações de exames durante minha experiência na área da saúde.
+- Desenvolvimento de projetos com ESP32, reconhecimento de fala e modelos de inteligência artificial.
+- Desenvolvimento de plataformas web e projetos educacionais, como o Portal Escolar Integrado (em desenvolvimento) e o Entrelinhas.
+- Experimentos com modelos locais de IA, Linux, servidores e homelab.
 - Formação complementar pelo programa Codifica Jovens Gazin, com atividades envolvendo programação, inteligência artificial e robótica.
-- Desenvolvimento de projetos pessoais e escolares em diferentes áreas da tecnologia.
 
 ## Conhecimentos e estudos
 
@@ -92,7 +94,7 @@ I'm Victor Daniel dos Santos Lima, a student from Paraná, Brazil, currently wor
 
 Much of what I know about technology comes from independent study and personal projects. I enjoy understanding how things work, exploring unfamiliar subjects and putting what I learn into practice.
 
-I'm interested in computer science, artificial intelligence, robotics, electronics and science in general. I plan to pursue a degree in Computer Science and further explore academia and scientific research.
+I'm interested in computing, artificial intelligence, robotics, electronics and science in general. I plan to pursue higher education, explore different areas of technology and learn more about academia and scientific research.
 
 ### Featured project
 
@@ -134,9 +136,11 @@ Developed with HTML, CSS and JavaScript, with a focus on accessibility, the read
 ### Experience
 
 - Young Apprentice at Gazin Tech.
-- Previous experience in healthcare, where I developed a tool using Python and OCR to automate data entry from medical examination requests.
+- Developed a Python tool using OCR to automate data entry from medical examination requests during my time working in healthcare.
+- Projects involving ESP32, speech recognition and AI models.
+- Web platforms and educational projects, including Portal Escolar Integrado (in development) and Entrelinhas.
+- Experiments with local AI models, Linux, servers and a homelab.
 - Additional technology training through the Codifica Jovens Gazin program, involving programming, artificial intelligence and robotics.
-- Independent and school projects across different areas of technology.
 
 ### Technical background
 
