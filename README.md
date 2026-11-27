@@ -1,4 +1,3 @@
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
@@ -19,9 +18,7 @@ Tenho interesse em computação, inteligência artificial, robótica, eletrônic
 
 <p align="center">
   <a href="https://entrelinhas.vire.dev.br">
-    <img src="./assets/entrelinhas.webp"
-         alt="Página inicial do Entrelinhas"
-         width="800">
+    <img src="./assets/entrelinhas.webp" alt="Página inicial do Entrelinhas" width="800">
   </a>
 </p>
 
@@ -101,6 +98,12 @@ I'm interested in computer science, artificial intelligence, robotics, electroni
 
 #### [Entrelinhas](https://entrelinhas.vire.dev.br)
 
+<p align="center">
+  <a href="https://entrelinhas.vire.dev.br">
+    <img src="./assets/entrelinhas.webp" alt="Entrelinhas digital library homepage" width="800">
+  </a>
+</p>
+
 A free digital library of Brazilian literary classics that I developed as a school project to encourage reading and improve access to literature.
 
 Entrelinhas allows users to read literary works directly in their browsers without registration, offering features that support both reading and studying.
@@ -122,8 +125,8 @@ Developed with HTML, CSS and JavaScript, with a focus on accessibility, the read
 | :--- | :--- | :--- |
 | 2026 | Brazilian National Artificial Intelligence Olympiad (ONIA) | **Bronze medal** |
 | 2026 | Educational Robotics and Programming Championship (CROPE) | **First-place trophy** in the Line Follower category, with the robot *Carreirinha* |
-| 2026 | Brazilian Olympiad of Innovation, Science and Technology (OBICT) | Qualified for the fourth stage |
-| 2026 | National Digital Astronomy Olympiad (ONAD) | Qualified for the fourth stage |
+| 2026 | Brazilian Olympiad of Innovation, Science and Technology (OBICT) | Qualified for the fourth, in-person stage — awaiting final results |
+| 2026 | National Digital Astronomy Olympiad (ONAD) | Qualified for the fourth, in-person stage — awaiting final results |
 | 2026 | Agrinho Programming — Front-end | Project selected among three regional highlights in the Umuarama Regional Education District |
 | 2026 | Brazilian Sustainability Olympiad | Qualified for the second stage |
 | 2025 | Brazilian Olympiad of Innovation, Science and Technology (OBICT) | Qualified for the third, in-person stage |
